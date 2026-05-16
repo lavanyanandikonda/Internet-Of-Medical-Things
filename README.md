@@ -119,17 +119,6 @@ The project implements three machine learning models:
 | Obesity | BMI ≥ 30 | Endocrinology |
 | Sleep Disorder | Sleep hours < 4 | Sleep Medicine |
 
-## Medical Specialists
-
-- **Dr. Abdul** - Cardiology
-- **Dr. Phanindra** - Pulmonology
-- **Dr. Chaitanya** - General Medicine
-- **Dr. Dev** - Neurology
-- **Dr. Emanuel** - Endocrinology
-- **Dr. Fahadh** - Sleep Medicine
-- **Dr. Geetha** - Hematology
-- **Dr. Harsh** - Emergency
-
 ## Data Analysis
 
 ### Visualizations Included
@@ -146,22 +135,4 @@ K-Means clustering identifies patient groups with similar health profiles using:
 - Elbow method for optimal cluster count
 - Silhouette score evaluation
 - Cluster center analysis
-
-## Notes
-
-- The notebook uses Google Colab features (can be adapted for local use)
-- Temperature values are converted from Celsius to Fahrenheit
-- BMI is calculated from height and weight
-- All predictions are based on medical thresholds provided in the system
-
-## License
-
-This project is for educational purposes in the Internet of Medical Things domain.
-
-## Author
-
-Capstone Project 2021-2023 (Student ID: 23064)
-
----
-
-For questions or improvements, please refer to the detailed code comments in the notebook.
+  
